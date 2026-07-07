@@ -1,0 +1,22 @@
+# Bytecode / cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Salida de PyInstaller
+build/
+dist/
+*.spec
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
+
+# Configuración de editores
+.vscode/
+.idea/
